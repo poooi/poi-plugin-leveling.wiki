@@ -1,8 +1,8 @@
 "Leveling" is a poi new-window plugin that helps you in planning ship leveling.
 
-- [Instruction](#Instruction)
-- [Advanced: Templates](#Advanced-Templates)
-- [Bug Report and Suggestions](#Bug-Report-and-Suggestions)
+- [Instruction](#instruction)
+- [Advanced: Templates](#advanced-templates)
+- [Bug Report and Suggestions](#bug-report-and-suggestions)
 
 # Instruction
 
