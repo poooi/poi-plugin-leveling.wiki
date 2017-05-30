@@ -133,7 +133,7 @@ Click on **Apply to** to show a list of existing plans whose ship is applicable 
 
 # Bug Report and Suggestions
 
-Please open an issue for any bug report and suggestions: [New Issue](https://github.com/Javran/poi-plugin-leveling/issues/new)
+Please open an issue for any bug report and suggestions: [New Issue](https://github.com/poooi/poi-plugin-leveling/issues/new)
 
 
 
